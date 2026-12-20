@@ -1,0 +1,47 @@
+{
+  "name": "litterbox-card",
+  "version": "0.1.0",
+  "description": "HACS-compatible Home Assistant Lovelace custom card for the Thereye ER-SC08 smart cat litter box (tuya-local).",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "homepage": "https://github.com/vitals5/litterbox-card#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vitals5/litterbox-card.git"
+  },
+  "bugs": {
+    "url": "https://github.com/vitals5/litterbox-card/issues"
+  },
+  "main": "dist/litterbox-card.js",
+  "module": "dist/litterbox-card.js",
+  "files": [
+    "dist/litterbox-card.js",
+    "hacs.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "dev": "vite --config vite.dev.config.ts",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tests",
+    "lint:fix": "eslint --fix src tests",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "npm run lint && npm run typecheck && npm test && npm run build"
+  },
+  "dependencies": {
+    "lit": "^3.2.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.22.0",
+    "eslint": "^9.22.0",
+    "globals": "^16.0.0",
+    "happy-dom": "^17.4.4",
+    "typescript": "^5.8.2",
+    "typescript-eslint": "^8.26.1",
+    "vite": "^6.2.2",
+    "vitest": "^3.0.9"
+  }
+}
