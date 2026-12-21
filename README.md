@@ -4,6 +4,10 @@ HACS-kompatible Home Assistant Lovelace Custom Card für das **Thereye ER-SC08**
 
 Das Design orientiert sich direkt an der Hersteller-App mit warmem Creme-Farbschema (plus automatischem Dark Mode), interaktiver technischer SVG-Zeichnung des ER-SC08, Aktionsleiste, Tageswerten (`Daily Record`), Aktivitätsverlauf (`Activity Timeline`) und integriertem Einstellungs-Panel.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vitals5/litterbox-card/main/docs/screenshot.jpg" alt="Litterbox Card Screenshot (Thereye ER-SC08 Dark Mode)" width="380" />
+</p>
+
 ## Features
 
 - **Zero-Config Auto-Discovery**: Erkennt das Thereye ER-SC08 Gerät automatisch über `device_id`, Hersteller/Modell (`Thereye` / `ER-SC08`), `tuya_local` oder optionales `entity_prefix`.

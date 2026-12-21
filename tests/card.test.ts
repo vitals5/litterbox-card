@@ -19,6 +19,11 @@ describe('litterbox-card', () => {
     expect(window.customCards?.some((c) => c.type === 'litterbox-card')).toBe(true);
   });
 
+  it('defaults to full 12-column grid width', () => {
+    const card = document.createElement('litterbox-card') as LitterboxCard;
+    expect(card.getGridOptions().columns).toBe(12);
+  });
+
   it('renders title, status row, SVG, daily record metrics, and timeline', async () => {
     const card = document.createElement('litterbox-card') as LitterboxCard;
     document.body.appendChild(card);

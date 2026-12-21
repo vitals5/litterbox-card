@@ -147,7 +147,7 @@ export class LitterboxCard extends LitElement {
 
   public getGridOptions(): LovelaceGridOptions {
     return {
-      columns: 6,
+      columns: 12,
       min_columns: 4,
       max_columns: 12,
       rows: 'auto',

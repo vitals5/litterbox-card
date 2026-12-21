@@ -1,6 +1,6 @@
 {
   "name": "litterbox-card",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "HACS-compatible Home Assistant Lovelace custom card for the Thereye ER-SC08 smart cat litter box (tuya-local).",
   "type": "module",
   "private": false,
